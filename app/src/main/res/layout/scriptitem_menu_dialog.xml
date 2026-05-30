@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout android:id="@+id/ll_popmenu"
+        android:background="@color/colorGlobalBlack"
+        android:orientation="vertical"
+        android:layout_centerInParent="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:textSize="12sp"
+            android:id="@+id/tv_script_item_run"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/colorWhite"
+            android:text="开始运行"
+            android:layout_marginTop="5dp"
+            android:layout_marginRight="10dp"
+            android:gravity="center"
+            android:drawableLeft="@drawable/scriptlist_menu_ic_function"
+            android:drawablePadding="5dp"/>
+        <TextView
+            android:textSize="12sp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="设置循环"
+            android:layout_marginTop="5dp"
+            android:layout_marginRight="10dp"
+            android:textColor="@color/colorWhite"
+            android:gravity="center"
+            android:drawableLeft="@drawable/scriptlist_menu_ic_setting"
+            android:drawablePadding="5dp"/>
+        <TextView
+            android:textSize="12sp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="定时运行"
+            android:layout_marginTop="5dp"
+            android:layout_marginRight="10dp"
+            android:textColor="@color/colorWhite"
+            android:gravity="center"
+            android:drawableLeft="@drawable/scriptlist_menu_ic_timing"
+            android:drawablePadding="5dp"/>
+        <TextView
+            android:textSize="12sp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="开机运行"
+            android:layout_marginTop="5dp"
+            android:layout_marginRight="10dp"
+            android:textColor="@color/colorWhite"
+            android:gravity="center"
+            android:drawableLeft="@drawable/scriptlist_menu_ic_resrun"
+            android:drawablePadding="5dp"/>
+    </LinearLayout>
+
+
+</LinearLayout>

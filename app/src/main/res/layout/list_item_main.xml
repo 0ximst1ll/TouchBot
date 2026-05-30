@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="70dp">
+
+    <ImageView
+        android:id="@+id/item_main_ig_dropdown"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/scriptlist_r_ic_dropdown"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true"/>
+
+
+    <RelativeLayout
+        android:id="@+id/rl_script_item"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_toLeftOf="@id/item_main_ig_dropdown"
+        android:layout_centerVertical="true">
+
+        <ImageView
+            android:id="@+id/img_script_select"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/script_select"
+            android:scaleType="fitCenter"
+            android:layout_centerVertical="true"/>
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toRightOf="@+id/img_script_select"
+            android:layout_centerVertical="true">
+            <TextView
+                android:textSize="17sp"
+                android:textColor="#262626"
+                android:ellipsize="end"
+                android:id="@+id/tv_script_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:maxLines="1"
+                android:text="脚本名"
+                android:layout_centerVertical="true"/>
+
+            <TextView
+                android:textSize="12sp"
+                android:textColor="#a8a8a8"
+                android:id="@+id/tv_script_description"
+                android:visibility="gone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:maxLines="1"
+                android:text="脚本描述"
+                android:layout_centerVertical="true"/>
+        </LinearLayout>
+    </RelativeLayout>
+    <View
+        android:background="@drawable/segmentation"
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"
+        android:layout_alignParentBottom="true"/>
+</RelativeLayout>

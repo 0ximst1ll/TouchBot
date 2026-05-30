@@ -1,0 +1,64 @@
+package com.lxyxlx.touchbot;
+
+import android.annotation.SuppressLint;
+import android.os.IBinder;
+import android.os.IInterface;
+
+import java.lang.reflect.Method;
+
+@SuppressLint("PrivateApi")
+public final class ServiceManager {
+    private final Method getServiceMethod;
+
+    private DisplayManager displayManager;
+    private InputManager inputManager;
+
+    // singleton
+    private volatile static ServiceManager _share = null;
+
+    // -----------------------------------------------------------------
+    // static single instances
+    public static ServiceManager shard() {
+        if (_share == null) {
+            synchronized (ServiceManager.class) {
+                if (_share == null) {
+                    _share = new ServiceManager();
+
+                }
+            }
+        }
+        return _share;
+    }
+
+    private ServiceManager() {
+        try {
+            getServiceMethod = Class.forName("android.os.ServiceManager").getDeclaredMethod("getService", String.class);
+        } catch (Exception e) {
+            throw new AssertionError(e);
+        }
+    }
+
+    private IInterface getService(String service, String type) {
+        try {
+            IBinder binder = (IBinder) getServiceMethod.invoke(null, service);
+            Method asInterfaceMethod = Class.forName(type + "$Stub").getMethod("asInterface", IBinder.class);
+            return (IInterface) asInterfaceMethod.invoke(null, binder);
+        } catch (Exception e) {
+            throw new AssertionError(e);
+        }
+    }
+
+    public DisplayManager getDisplayManager() {
+        if (displayManager == null) {
+            displayManager = new DisplayManager(getService("display", "android.hardware.display.IDisplayManager"));
+        }
+        return displayManager;
+    }
+
+    public InputManager getInputManager() {
+        if (inputManager == null) {
+            inputManager = new InputManager(getService("input", "android.hardware.input.IInputManager"));
+        }
+        return inputManager;
+    }
+}

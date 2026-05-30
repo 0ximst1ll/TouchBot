@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:id="@+id/ll_popmenu" android:background="@drawable/popup_menu" android:orientation="vertical" android:paddingTop="20dp" android:paddingBottom="20dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+            <TextView android:textSize="18sp"  android:id="@+id/tv_new_script"  android:background="@drawable/selector_dialog_menu_text" android:paddingLeft="20dp" android:paddingTop="12dp" android:paddingRight="50dp" android:paddingBottom="12dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="新建脚本" android:drawableLeft="@drawable/menu_ic_newscript" android:drawablePadding="10dp"/>
+            <TextView android:textSize="18sp"  android:id="@+id/tv_record_script"  android:background="@drawable/selector_dialog_menu_text" android:paddingLeft="20dp" android:paddingTop="12dp" android:paddingRight="50dp" android:paddingBottom="12dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="录制脚本" android:drawableLeft="@drawable/menu_ic_wifi" android:drawablePadding="10dp"/>
+            <TextView android:textSize="18sp"  android:id="@+id/tv_import_script" android:background="@drawable/selector_dialog_menu_text" android:paddingLeft="20dp" android:paddingTop="12dp" android:paddingRight="50dp" android:paddingBottom="12dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="导入脚本" android:drawableLeft="@drawable/menu_ic_import" android:drawablePadding="10dp"/>
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>
